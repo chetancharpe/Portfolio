@@ -4,7 +4,6 @@ This repository contains the source code for a personal 3D portfolio built with 
 
 Portfolio customized for **Chetan Charpe** (AI & ML Engineer / Full-Stack Developer — Bhopal, MP).
 
-![Portfolio Preview](public/images/preview1.png)
 
 ## Table of Contents
 
